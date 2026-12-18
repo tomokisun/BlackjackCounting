@@ -1,18 +1,10 @@
 #!/bin/bash
-
-# Value to change MARKETING_VERSION to
-NEW_VERSION=$(date '+%y').$(date '+%m').$(date '+%d')
-
-# Path to the project.pbxproj file
-PDXPROJ_FILE="BlackjackCounting.xcodeproj/project.pbxproj"
-
-# Pattern to find the MARKETING_VERSION line
-VERSION_PATTERN="MARKETING_VERSION ="
-
-# String for replacing the MARKETING_VERSION line
-REPLACEMENT="MARKETING_VERSION = $NEW_VERSION;"
-
-# Replace MARKETING_VERSION in the file
-sed -i '' "s/$VERSION_PATTERN.*/$REPLACEMENT/g" "$PDXPROJ_FILE"
-
-echo "MARKETING_VERSION has been changed to $NEW_VERSION."
+set -euo pipefail
+# Keep the generated project and XcodeGen in sync with the four-digit App Store version.
+version=$(date '+%Y.%m.%d' | sed 's/\.0/./g')
+project="BlackjackCounting.xcodeproj/project.pbxproj"
+sed -i '' -E "s/(MARKETING_VERSION = )[0-9.]+;/\\1$version;/" "$project"
+sed -i '' -E "s/(MARKETING_VERSION: )\"[0-9.]+\"/\\1\"$version\"/" project.yml
+grep -Fq "MARKETING_VERSION = $version;" "$project"
+grep -Fq "MARKETING_VERSION: \"$version\"" project.yml
+printf 'MARKETING_VERSION = %s\n' "$version"
