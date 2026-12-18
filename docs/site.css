@@ -1,0 +1,19 @@
+:root {color-scheme: dark; font: 17px/1.65 system-ui, -apple-system, sans-serif; background: #061c1d; color: #f4fbf5}
+body {margin: auto; max-width: 44rem; padding: 2rem max(5vw, 18px) 3rem; overflow-wrap: anywhere}
+nav, footer {display:flex; align-items:center; justify-content: space-between; flex-wrap:wrap; gap: 1rem}
+nav {border-bottom: 1px solid #315451; padding-bottom: 1.5rem}
+nav strong {display:flex; align-items:center; gap:.8rem; font-size:1.2rem; letter-spacing:-.03em}
+nav span {display:inline-grid; place-items:center; width:1.6rem; height:2.2rem; border-radius:.3rem; background:#fffbf4;
+  color:#db314d; font-size:1.65rem; transform:rotate(9deg); box-shadow:-7px -1px #80f3c7}
+a {color:#80f3c7; text-underline-offset: .2rem}
+a:hover {color:white}
+h1, .title {font-size:clamp(2rem,5.8vw,3.2rem); line-height:1.2; letter-spacing:-.045em; margin:2.6rem 0 1rem}
+h2 {line-height:1.35; margin:2rem 0 .55rem; font-size:1.27rem}
+p {margin:0 0 1rem; color:#c2dcd7}
+strong {color:#f4fbf5}
+aside {border-radius:1rem; padding:1.2rem; background:#103332; margin:1.6rem 0}
+aside p:last-child {margin-bottom:0}
+section, footer {margin-top:2.7rem; border-top:1px solid #315451}
+section:lang(ja) {line-height:1.85}
+section:lang(ja) .title {font-size:clamp(1.9rem,5vw,2.55rem); letter-spacing:0}
+footer {padding-top:1.4rem; font-size:.9rem; color:#accac5}
