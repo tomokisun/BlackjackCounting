@@ -1,0 +1,8 @@
+Blackjack Counting is an offline educational flashcard app for practicing signed mental arithmetic using the Hi-Lo value groups. No login, purchases, ads, permissions or server access are needed.
+
+The earlier free-form manual counter has been removed. There is no user-entered card or game data, camera input, tracking of an external shoe, live count display, betting advice, stakes, chips, money, operator integration or rewards. The app generates the entire question in advance. Input is limited to selecting a proposed answer to each question. No blackjack rounds are played. The app has an adult age rating because of the subject.
+
+1. Launch in English or Japanese. On the first five of hearts choose +1. Tap Next question. The king has a value of -1. Choose a wrong answer to add it to review.
+2. Select Pairs. The opening queen and four cancel, so choose 0. Select Sequence and use Next card four times. The first five-card exercise totals +2. Replay repeats the same exercise.
+3. The Guide tab has a worked example. Progress shows on-device results and offers a retry for missed questions.
+4. The sliders at top right open settings, including pace, hints, haptics, support, privacy and deletion of local training data.

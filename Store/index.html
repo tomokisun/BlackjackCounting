@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blackjack Counting · Store</title>
+<style>
+:root{font:16px/1.55 system-ui,-apple-system,sans-serif;color:#f8fffc;background:#061c1d;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1460px;padding:clamp(18px,4vw,58px)}
+header,main,nav,footer,.switch{display:flex;align-items:center;gap:1rem}
+header,footer{justify-content:space-between;flex-wrap:wrap}
+header,main{padding-bottom:1.5rem;margin-bottom:1.5rem;border-bottom:1px solid #264140}
+header img{width:clamp(64px,8vw,100px);height:auto;border-radius:22%}
+h1,p{margin:0}h1{font:800 clamp(1.06rem,2.5vw,2.1rem)/1.35 system-ui;letter-spacing:-.03em}
+p,footer{color:#afcbc4;font-size:clamp(.84rem,1.25vw,1.1rem)}
+a{color:#80f3c7;text-decoration:none}a:hover{text-decoration:underline}
+button{cursor:pointer;color:inherit;font:600 .9rem system-ui;border:1px solid #294b47;background:#123430;border-radius:2rem;padding:12px 20px}
+button[aria-pressed=true]{background:#80f3c7;color:#062b27}
+main{align-items:flex-start;gap:clamp(12px,2vw,30px)}
+figure{margin:0;flex:0 0 36%;max-width:476px}
+video{display:block;width:100%;height:auto;aspect-ratio:886/1920;border-radius:26px;background:#102d2e;box-shadow:0 0 0 1px #234b43}
+figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;margin-top:1rem;color:#afcbc4;font-size:.88rem}
+#gallery{display:grid;flex:1;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.5vw,22px)}
+#gallery img{width:100%;height:auto;display:block;border-radius:14px}
+#gallery a:focus-visible,img:hover{outline:2px solid #80f3c7;outline-offset:3px}
+@media (max-width:720px){main{display:block}figure{margin:0 auto 22px;max-width:270px}#gallery{grid-template-columns:repeat(2,minmax(0,1fr))}header img{width:60px}header .switch{margin:auto}nav{gap:.6rem}}
+</style>
+</head>
+<body>
+<header>
+<nav><img src="../Multiplatform/Assets.xcassets/AppIcon.appiconset/Counting.png" alt=""><div><h1 id="name"></h1><p id="subtitle"></p></div></nav>
+<div class="switch"><button lang="ja" id="ja" aria-pressed="true">日本語</button><button lang="en" id="en-US" aria-pressed="false">English</button></div>
+</header>
+<main>
+<figure>
+<video controls playsinline preload="metadata" width="886" height="1920"></video>
+<figcaption><span>iPhone · 28.8s</span><a id="movie"></a></figcaption>
+</figure>
+<div id="gallery"></div>
+</main>
+<footer><span>Blackjack Counting · 2026.12.19 (15)</span><a href="https://tomokisun.github.io/BlackjackCounting/" id="support"></a></footer>
+<script>
+const get=id=>document.getElementById(id);
+const slides=['01-single','02-pair','03-breakdown','04-guide','05-retry','06-progress'];
+const labels={
+  ja:['ブラックジャック カウンティング','Hi-Loの暗算を1枚・2枚・連続で練習','動画を開く','サポート','1枚の値','2枚の合計','連続の暗算','覚え方','復習','練習記録'],
+  'en-US':['Blackjack Counting','Hi-Lo card practice & drills','Open video','Support','Single card','Pairs','Sequence','Guide','Review','Progress']
+};
+function select(locale){
+  const copy=labels[locale];
+  document.documentElement.lang=locale;
+  for(const key of Object.keys(labels))get(key).setAttribute('aria-pressed',String(key===locale));
+  ['name','subtitle','movie','support'].forEach((key,i)=>get(key).textContent=copy[i]);
+  const movie=locale+'/Counting.mp4';
+  get('movie').href=movie;
+  document.querySelector('video').poster=locale+'/Poster.jpg';
+  document.querySelector('video').src=movie;
+  get('gallery').replaceChildren(...slides.map((photo,i)=>{
+    const a=document.createElement('a'), img=new Image();
+    img.src=a.href=locale+'/screenshots/'+photo+'.png';
+    img.alt=copy[i+4];
+    img.width=1320;img.height=2868;
+    a.append(img);return a;
+  }));
+}
+for(const key of Object.keys(labels)) get(key).onclick=()=>select(key);
+select(location.hash==='#en'?'en-US':'ja');
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+trainer,flashcards,running,count,mental,math,arithmetic,memory,speed,quiz,offline,recall,pairs,deck

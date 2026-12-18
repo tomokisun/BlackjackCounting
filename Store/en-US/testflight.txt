@@ -1,0 +1,1 @@
+Try Single, Pairs and Sequence. Check card readability and button placement, retry a missed question from Progress, and relaunch during a sequence to verify that it resumes at the same card.

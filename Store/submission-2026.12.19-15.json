@@ -1,0 +1,54 @@
+{
+  "appId": "1544949227",
+  "version": "2026.12.19",
+  "versionId": "10103f0e-27fa-4110-9e77-8eec5e6a4c00",
+  "platform": "IOS",
+  "buildId": "52533517-7771-4291-bb3d-de380764b6f1",
+  "submissionId": "ed69ff99-db26-49b2-89e7-d6d69d0e9ade",
+  "submittedDate": "2026-12-18T18:30:58.203Z",
+  "bundleId": "com.tomoki-sun.app.ios.BlackjackCounting",
+  "buildNumber": "15",
+  "stateAtSubmission": "WAITING_FOR_REVIEW",
+  "releaseType": "MANUAL",
+  "ageRatingJPN": "EIGHTEEN_PLUS",
+  "ipaSHA256": "abd263c7cf99702b22f38e649604712a678f3f2278a6d6d2b83e4e142ef73daf",
+  "validation": {
+    "errors": 0,
+    "warnings": 3,
+    "infos": 1,
+    "blocking": 0
+  },
+  "reviewItems": [
+    "appStoreVersions"
+  ],
+  "listing": {
+    "ja": {
+      "displayType": "APP_IPHONE_67",
+      "screenshots": [
+        "01-single.png",
+        "02-pair.png",
+        "03-breakdown.png",
+        "04-guide.png",
+        "05-retry.png",
+        "06-progress.png"
+      ],
+      "preview": "Counting.mp4",
+      "poster": "00:00:01:00",
+      "videoDelivery": "COMPLETE"
+    },
+    "en-US": {
+      "displayType": "APP_IPHONE_67",
+      "screenshots": [
+        "01-single.png",
+        "02-pair.png",
+        "03-breakdown.png",
+        "04-guide.png",
+        "05-retry.png",
+        "06-progress.png"
+      ],
+      "preview": "Counting.mp4",
+      "poster": "00:00:01:00",
+      "videoDelivery": "COMPLETE"
+    }
+  }
+}

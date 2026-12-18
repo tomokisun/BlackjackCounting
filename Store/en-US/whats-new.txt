@@ -1,0 +1,4 @@
+• The manual counter has been replaced with three practice modes using cards dealt by the app.
+• Check each answer, replay a sequence and retry missed questions.
+• Keep your place across sessions and see your seven-day practice chart.
+• Choose your pace, hints and haptics. Japanese is now supported.

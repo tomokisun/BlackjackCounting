@@ -1,0 +1,22 @@
+A five is +1. A king is −1. What happens when you see them together?
+
+Practice the Hi-Lo count in short exercises. Start with a single card, then build up to pairs and longer sequences. You can try the first question as soon as you open the app.
+
+THREE WAYS TO PRACTICE
+
+• Single — Pick −1, 0 or +1 for each card. Keep the rank hints visible while you learn, then tap the light bulb to hide them.
+• Pairs — Add the values of two cards. Spot pairs that cancel out at a glance.
+• Sequence — Start at zero and remember the total as five or ten cards go by. Reveal them yourself or choose a timed pace. Replay the sequence if you lose your place.
+
+LEARN FROM EACH ANSWER
+
+Check the value of each card after you answer. Try the interactive example in the guide, or go straight to the questions you missed. Each mode remembers where you left off.
+
+MAKE IT A HABIT
+
+Choose sets of 5, 10 or 20 questions. Track accuracy, your best streak and the last seven days of practice. Your progress is stored on your device. No login, ads or internet connection needed for practice.
+
+Blackjack Counting is a study tool. All questions use cards dealt by the app. It cannot track live games or accept outside cards. There is no wagering or prize system.
+
+Terms of Use (Apple Standard EULA)
+https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
